@@ -348,7 +348,12 @@ nav a[data-drx-nav-noop]{cursor:default!important}
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-ctx-t),
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-route-t),
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-agents-t),
-[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-tti-t){
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-tti-t),
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-euv-t),
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-aisoc-t),
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-lake-t),
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-ahub-t),
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]#drx-dashboards{
   position:relative!important;
   overflow:hidden!important;
 }
@@ -362,7 +367,12 @@ nav a[data-drx-nav-noop]{cursor:default!important}
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-ctx-t) [data-framer-background-image-wrapper],
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-route-t) [data-framer-background-image-wrapper],
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-agents-t) [data-framer-background-image-wrapper],
-[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-tti-t) [data-framer-background-image-wrapper]{
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-tti-t) [data-framer-background-image-wrapper],
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-euv-t) [data-framer-background-image-wrapper],
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-aisoc-t) [data-framer-background-image-wrapper],
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-lake-t) [data-framer-background-image-wrapper],
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-ahub-t) [data-framer-background-image-wrapper],
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]#drx-dashboards [data-framer-background-image-wrapper]{
   z-index:0!important;
 }
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-pipeline-t) [data-framer-background-image-wrapper] img,
@@ -375,7 +385,12 @@ nav a[data-drx-nav-noop]{cursor:default!important}
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-ctx-t) [data-framer-background-image-wrapper] img,
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-route-t) [data-framer-background-image-wrapper] img,
 [data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-agents-t) [data-framer-background-image-wrapper] img,
-[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-tti-t) [data-framer-background-image-wrapper] img{
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-tti-t) [data-framer-background-image-wrapper] img,
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-euv-t) [data-framer-background-image-wrapper] img,
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-aisoc-t) [data-framer-background-image-wrapper] img,
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-lake-t) [data-framer-background-image-wrapper] img,
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]:has(#drx-ahub-t) [data-framer-background-image-wrapper] img,
+[data-framer-name="Section Features"] [data-framer-name="Visual BG"]#drx-dashboards [data-framer-background-image-wrapper] img{
   object-fit:cover!important;
   width:100%!important;
   height:100%!important;
