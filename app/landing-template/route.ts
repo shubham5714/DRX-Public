@@ -1196,6 +1196,23 @@ const APPEAR_STYLE = `<style id="drx-scroll-appear">
   pointer-events:auto!important;
   z-index:2!important;
 }
+[data-framer-name="Section Benefits"] .drx-benefit-overlay{
+  position:absolute!important;
+  inset:0!important;
+  z-index:3!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  pointer-events:none!important;
+  padding:16px!important;
+  box-sizing:border-box!important;
+}
+[data-framer-name="Section Benefits"] .drx-benefit-overlay svg{
+  width:100%!important;
+  height:100%!important;
+  max-height:100%!important;
+  display:block!important;
+}
 /* Mobile: stack tabs above the per-tab visual (Framer desktop row has no mobile variant). */
 @media (max-width:809.98px){
   [data-framer-name="Section Benefits"] [data-framer-name="Tab1 / Desktop"]{
@@ -1282,6 +1299,11 @@ const APPEAR_STYLE = `<style id="drx-scroll-appear">
     white-space:normal!important;
     overflow:visible!important;
   }
+}
+/* Testimonials: hide avatar and person name; keep the title, company line. */
+[data-framer-name="Section Testimonials"] [data-framer-name="Client Headshot"],
+[data-framer-name="Section Testimonials"] [data-framer-name="Name"]{
+  display:none!important;
 }
 @media (prefers-reduced-motion:reduce){
   .drx-reveal-word,.drx-reveal-word.drx-reveal-word-in,
